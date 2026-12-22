@@ -1,12 +1,14 @@
 package edu.sst.volunteershifthub.dto;
 
 import java.util.List;
+import jakarta.validation.constraints.Email;
 
 public class OrganizerProfilePatchRequest {
 
     private String organizationName;
     private boolean organizationNameSupplied;
 
+    @Email
     private String email;
     private boolean emailSupplied;
 
